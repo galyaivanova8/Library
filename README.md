@@ -49,6 +49,7 @@ Library:
 
 Примерен изход:
 
+```
 Library: books=2, members=1, active checkouts=0
 Checkout created.
 Available ISBN-001? false
@@ -56,6 +57,8 @@ Available ISBN-001? true
 "Pod igoto" by Ivan Vazov (1850), 1894, 25.500000 лв., ISBN=ISBN-001
 "Nema zemya" by Ivan Vazov (1850), 1900, 18.900000 лв., ISBN=ISBN-002
 Total books created: 2
+```
+
 
 
 Автор:
